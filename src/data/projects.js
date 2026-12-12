@@ -33,7 +33,7 @@ export const projects = [
     technologies: ['Python', 'Streamlit', 'Groq API'],
     image: '/projects/rogex-ai.png',
     imageAlt: 'RogeX AI student assistant interface preview',
-    githubUrl: 'https://github.com/AnshikaTiwari-29/rogex-ai',
+    githubUrl: 'https://github.com/AnshikaTiwari-29/RogeX',
     liveUrl: 'https://rogexai.streamlit.app/',
   },
 ];
