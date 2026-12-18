@@ -116,10 +116,12 @@ Portfolio/
 │   ├── projects/
 │   │   ├── campushire.jpg
 │   │   └── rogex-ai.png
+│   ├── Anshika_Tiwari_Resume.docx
+│   ├── Anshika_Tiwari_Resume.pdf
 │   ├── favicon.svg
 │   ├── logo-at.jpg
 │   ├── profile.jpg
-│   └── resume.pdf
+│   └── resume-preview.png
 ├── src/
 │   ├── components/
 │   │   ├── About.jsx
@@ -189,7 +191,7 @@ Declarative React components transform data into accessible semantic DOM structu
 - **`Navbar.jsx`** — Renders the sticky 3D navigation dock, `BrandLogo`, theme button, social icons, and responsive mobile menu.
 - **`Projects.jsx`** — Renders browser-framed 3D blueprint cards (`ProjectCard`) with schematic SVG backdrops, running stack marquees, and external links.
 - **`Skills.jsx`** — Renders the 6-column full-width bento skill grid (`SkillCard`) with tone-matched accents and icon badges.
-- **`Resume.jsx`** — Renders the resume banner with `Download Resume` and `Open PDF` links pointing to `/resume.pdf`.
+- **`Resume.jsx`** — Renders the blueprint resume preview with `Download Resume` and `View Resume` links pointing to `/Anshika_Tiwari_Resume.pdf`.
 - **`ParticlePortrait.jsx`** — Draws the canvas dot-matrix portrait reveal and triangulated crystal shard scroll dispersion over the unchanged portrait image.
 - **`GridBackground.jsx`** — Draws the sticky architectural grid canvas with 3D depth shadows and cursor-driven vertex elevation.
 
@@ -224,7 +226,7 @@ Because there is no backend controller layer, **controller responsibilities live
 | `src/components/Projects.jsx` | Featured builds showcase | `SchematicBackdrop`, 3D blueprint preview, stack marquee, live/repo links |
 | `src/components/Education.jsx` | Academic journey board | Custom `AcademicCrestIcon`, 3D tilt card, SRMU timeline & focus marquee |
 | `src/components/Certifications.jsx` | Verified milestones grid | 2×2 3D card layout with PDF links (`/certificates/*.pdf`) |
-| `src/components/Resume.jsx` | Resume call-to-action | Download & new-tab open links for `public/resume.pdf` |
+| `src/components/Resume.jsx` | Resume call-to-action | Download & new-tab open links for `public/Anshika_Tiwari_Resume.pdf` |
 | `src/components/Contact.jsx` | Two-box contact workspace | Left `mailto:` composer + right profile card with copyable email |
 | `src/components/Footer.jsx` | 3-column site footer | Identity bio, quick links, social pills, copyright, `scrollToTop` |
 

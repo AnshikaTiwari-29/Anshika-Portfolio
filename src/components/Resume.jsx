@@ -189,7 +189,8 @@ export default function Resume() {
 
                   <p className="project-card__overview">
                     Includes live clickable hyperlinks inside the PDF for GitHub, LinkedIn,
-                    Portfolio, Email, and direct Contact No., formatted cleanly on a single page.
+                    Portfolio, Email, and live project demos &amp; repositories, formatted cleanly
+                    on a single page.
                   </p>
                 </div>
 
