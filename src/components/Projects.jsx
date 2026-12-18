@@ -14,7 +14,7 @@ function getHostLabel(url) {
   }
 }
 
-function SchematicBackdrop({ patternId, className }) {
+export function SchematicBackdrop({ patternId, className }) {
   return (
     <svg
       className={className}

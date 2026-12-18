@@ -7,6 +7,7 @@ import {
   Mail,
   MapPin,
   MessageSquare,
+  Phone,
   Send,
   User,
 } from 'lucide-react';
@@ -16,7 +17,7 @@ import { profile } from '../data/profile';
 export default function Contact() {
   const formBoardRef = useRef(null);
   const profileBoardRef = useRef(null);
-  const [copied, setCopied] = useState(false);
+  const [copiedField, setCopiedField] = useState(null);
   const [formState, setFormState] = useState({
     name: '',
     email: '',
@@ -25,13 +26,15 @@ export default function Contact() {
   });
   const [feedback, setFeedback] = useState('');
 
-  const handleCopyEmail = async () => {
+  const handleCopyValue = async (field, value) => {
     try {
-      await navigator.clipboard.writeText(profile.email);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 2200);
+      await navigator.clipboard.writeText(value);
+      setCopiedField(field);
+      window.setTimeout(() => {
+        setCopiedField((prev) => (prev === field ? null : prev));
+      }, 2200);
     } catch {
-      setFeedback(`You can reach me directly at ${profile.email}.`);
+      setFeedback(`You can reach me directly at ${value}.`);
     }
   };
 
@@ -260,10 +263,46 @@ export default function Contact() {
                     <button
                       type="button"
                       className="contact-card__copy"
-                      onClick={handleCopyEmail}
+                      onClick={() => handleCopyValue('email', profile.email)}
                       aria-label={`Copy email address ${profile.email}`}
                     >
-                      {copied ? (
+                      {copiedField === 'email' ? (
+                        <>
+                          <Check size={13} aria-hidden="true" />
+                          <span>Copied</span>
+                        </>
+                      ) : (
+                        <>
+                          <Copy size={13} aria-hidden="true" />
+                          <span>Copy</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+
+                  <div className="contact-card">
+                    <a
+                      href={`tel:${profile.phone}`}
+                      className="contact-card__left contact-email-link"
+                      aria-label={`Call ${profile.phone}`}
+                    >
+                      <span className="contact-card__icon" aria-hidden="true">
+                        <Phone size={17} />
+                      </span>
+                      <div>
+                        <div className="contact-card__label">Contact No.</div>
+                        <div className="contact-card__value contact-email-link__text">
+                          {profile.phone}
+                        </div>
+                      </div>
+                    </a>
+                    <button
+                      type="button"
+                      className="contact-card__copy"
+                      onClick={() => handleCopyValue('phone', profile.phone)}
+                      aria-label={`Copy contact number ${profile.phone}`}
+                    >
+                      {copiedField === 'phone' ? (
                         <>
                           <Check size={13} aria-hidden="true" />
                           <span>Copied</span>

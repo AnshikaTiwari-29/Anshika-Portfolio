@@ -169,17 +169,17 @@ export const portraitAsset = {
   <path d="M25.6 36.2H38.4" stroke="#C6A978" />
 </svg>`,
   },
-  'public/resume.pdf': {
-    id: 'public/resume.pdf',
-    name: 'resume.pdf',
-    path: 'public > resume.pdf',
+  'public/Anshika_Tiwari_Resume.pdf': {
+    id: 'public/Anshika_Tiwari_Resume.pdf',
+    name: 'Anshika_Tiwari_Resume.pdf',
+    path: 'public > Anshika_Tiwari_Resume.pdf',
     language: 'Document',
     badge: 'PDF',
     syntax: 'json',
     activeLine: 3,
     code: `{
   "file": "Anshika_Tiwari_Resume.pdf",
-  "path": "/resume.pdf",
+  "path": "/Anshika_Tiwari_Resume.pdf",
   "downloadable": true,
   "owner": "Anshika Tiwari"
 }`,
@@ -364,7 +364,7 @@ export const explorerTree = [
       { id: 'public/favicon.svg', name: 'favicon.svg', type: 'file', badge: 'SVG' },
       { id: 'dist/index.html', name: 'index.html', type: 'file', badge: 'HTML' },
       { id: 'public/profile.jpg', name: 'profile.jpg', type: 'file', badge: 'IMG' },
-      { id: 'public/resume.pdf', name: 'resume.pdf', type: 'file', badge: 'PDF' },
+      { id: 'public/Anshika_Tiwari_Resume.pdf', name: 'Anshika_Tiwari_Resume.pdf', type: 'file', badge: 'PDF' },
     ],
   },
   {
@@ -391,7 +391,7 @@ export const explorerTree = [
       },
       { id: 'public/favicon.svg', name: 'favicon.svg', type: 'file', badge: 'SVG' },
       { id: 'public/profile.jpg', name: 'profile.jpg', type: 'file', badge: 'IMG' },
-      { id: 'public/resume.pdf', name: 'resume.pdf', type: 'file', badge: 'PDF' },
+      { id: 'public/Anshika_Tiwari_Resume.pdf', name: 'Anshika_Tiwari_Resume.pdf', type: 'file', badge: 'PDF' },
     ],
   },
   {

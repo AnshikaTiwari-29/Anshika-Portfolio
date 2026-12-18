@@ -1,4 +1,23 @@
-# Anshika Tiwari — Personal Developer Portfolio
+<div align="center">
+
+# 👩‍💻 Anshika Tiwari
+
+### Aspiring Full-Stack Developer • B.Tech CSE Student • UI/UX Enthusiast
+
+Building modern, interactive, and thoughtfully designed web applications with a focus on meaningful digital experiences.
+
+<p align="center">
+  <a href="https://github.com/AnshikaTiwari-29" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/anshika-tiwari-b32567322" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://anshika-portfolio-bice.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:anshikatiwari29uk@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+</div>
+
+---
+
+An editorial, developer-workspace personal portfolio built with **React**, **Vite**, **ES6+ JavaScript**, and **CSS3** for **Anshika Tiwari** — a third-year B.Tech Computer Science and Engineering student aspiring to become a Full-Stack Developer.
 
 <p align="left">
   <img src="https://img.shields.io/badge/React-19.3.1-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19.3.1" />
@@ -7,8 +26,6 @@
   <img src="https://img.shields.io/badge/CSS3-Design%20Tokens-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Deployed-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Deployed on Vercel" />
 </p>
-
-An editorial, developer-workspace personal portfolio built with **React**, **Vite**, **ES6+ JavaScript**, and **CSS3** for **Anshika Tiwari** — a third-year B.Tech Computer Science and Engineering student aspiring to become a Full-Stack Developer.
 
 **Live Portfolio:** [https://anshika-portfolio-bice.vercel.app/](https://anshika-portfolio-bice.vercel.app/)  
 **Repository:** [https://github.com/AnshikaTiwari-29/Anshika-Portfolio](https://github.com/AnshikaTiwari-29/Anshika-Portfolio)

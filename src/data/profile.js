@@ -14,9 +14,10 @@ export const profile = {
   profileImageAlt: 'Portrait of Anshika Tiwari',
   portraitCaption: 'B.Tech CSE · Third Year',
   portraitInstitution: 'SRMU',
-  resumeUrl: '/resume.pdf',
+  resumeUrl: '/Anshika_Tiwari_Resume.pdf',
   resumeFileName: 'Anshika_Tiwari_Resume.pdf',
   email: 'anshikatiwari29uk@gmail.com',
+  phone: '6392584206',
   github: 'https://github.com/AnshikaTiwari-29',
   linkedin: 'https://www.linkedin.com/in/anshika-tiwari-b32567322',
   location: 'India',
@@ -35,5 +36,6 @@ export const navLinks = [
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
   { id: 'education', label: 'Education' },
+  { id: 'resume', label: 'Resume' },
   { id: 'contact', label: 'Contact' },
 ];
