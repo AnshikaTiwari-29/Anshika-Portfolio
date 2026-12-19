@@ -10,7 +10,7 @@ Building modern, interactive, and thoughtfully designed web applications with a 
   <a href="https://github.com/AnshikaTiwari-29" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/anshika-tiwari-b32567322" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://anshika-portfolio-bice.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:anshikatiwari29uk@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:anshikatiwari29@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
@@ -47,7 +47,7 @@ All portfolio copy, skills, projects, education details, and credentials are cle
 - **Institution:** Shri Ramswaroop Memorial University (SRMU), India
 - **Current Standing:** Third Year
 - **Focus Areas:** Full-Stack Web Development (`React.js`, `Node.js`, `Express.js`, `MongoDB`, `MySQL`), Core Programming (`Java`, `Python`, `JavaScript`), and AI-powered applications (`Streamlit`, `Groq API`).
-- **Contact:** [anshikatiwari29uk@gmail.com](mailto:anshikatiwari29uk@gmail.com) · [GitHub](https://github.com/AnshikaTiwari-29) · [LinkedIn](https://www.linkedin.com/in/anshika-tiwari-b32567322)
+- **Contact:** [anshikatiwari29@gmail.com](mailto:anshikatiwari29@gmail.com) · [GitHub](https://github.com/AnshikaTiwari-29) · [LinkedIn](https://www.linkedin.com/in/anshika-tiwari-b32567322)
 
 ---
 

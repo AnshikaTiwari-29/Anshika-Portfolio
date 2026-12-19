@@ -21,7 +21,7 @@ export const profile = {
   resumeUrl: `/Anshika_Tiwari_Resume.pdf?v=${resumeVersion}`,
   resumePreviewUrl: `/resume-preview.png?v=${resumePreviewVersion}`,
   resumeFileName: 'Anshika_Tiwari_Resume.pdf',
-  email: 'anshikatiwari29uk@gmail.com',
+  email: 'anshikatiwari29@gmail.com',
   phone: '6392584206',
   github: 'https://github.com/AnshikaTiwari-29',
   linkedin: 'https://www.linkedin.com/in/anshika-tiwari-b32567322',
