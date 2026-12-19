@@ -3,6 +3,9 @@
  * Update personal links and contact details here without modifying components.
  */
 
+const resumeVersion = import.meta.env.VITE_RESUME_VERSION || '2026-12-19';
+const resumePreviewVersion = import.meta.env.VITE_RESUME_PREVIEW_VERSION || resumeVersion;
+
 export const profile = {
   brandName: 'ANSHIKA TIWARI',
   name: 'Anshika Tiwari',
@@ -14,7 +17,9 @@ export const profile = {
   profileImageAlt: 'Portrait of Anshika Tiwari',
   portraitCaption: 'B.Tech CSE · Third Year',
   portraitInstitution: 'SRMU',
-  resumeUrl: '/Anshika_Tiwari_Resume.pdf',
+  resumeVersion,
+  resumeUrl: `/Anshika_Tiwari_Resume.pdf?v=${resumeVersion}`,
+  resumePreviewUrl: `/resume-preview.png?v=${resumePreviewVersion}`,
   resumeFileName: 'Anshika_Tiwari_Resume.pdf',
   email: 'anshikatiwari29uk@gmail.com',
   phone: '6392584206',

@@ -150,7 +150,7 @@ export default function Resume() {
                           aria-label="Open full Anshika Tiwari Resume PDF in a new browser tab"
                         >
                           <img
-                            src="/resume-preview.png"
+                            src={profile.resumePreviewUrl}
                             alt="Anshika Tiwari Resume — Full-Stack Developer, B.Tech CSE, Technical Skills, Development Experience, CampusHire, RogeX AI, Education, and Certifications"
                             className="resume-preview__img"
                             loading="lazy"
